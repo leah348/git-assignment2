@@ -1,0 +1,35 @@
+.thumbnails {
+  height: 20vh;
+
+  display: flex;
+  flex-direction: raw;
+  justify-content: center;
+}
+
+body {
+  background-color: aqua;
+}
+
+@media (min-width: 600px) {
+  body {
+    background-color: rgb(234, 99, 189);
+  }
+}
+
+h1 {
+  font-size: auto;
+  font-family: Impact, Haettenschweiler, "Arial Narrow Bold", sans-serif;
+  color: blue;
+
+  display: flex;
+  justify-content: center;
+}
+
+p {
+  font-size: auto;
+  font-family: Arial, Helvetica, sans-serif;
+  color: rgb(219, 243, 89);
+
+  display: flex;
+  justify-content: center;
+}
